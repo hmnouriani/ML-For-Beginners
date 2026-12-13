@@ -271,3 +271,6 @@ For product feedback or to search existing community posts, visit the Developer 
 - Review notebooks after each lesson for better understanding.
 - Practice implementing algorithms on your own.
 - Explore real-world datasets using learned concepts.
+ ## Educational Contribution
+
+This fork is used for learning and demonstrating GitHub collaboration and Pull Requests.
